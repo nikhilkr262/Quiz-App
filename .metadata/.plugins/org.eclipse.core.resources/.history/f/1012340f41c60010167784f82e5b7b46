@@ -1,0 +1,5 @@
+package com.nikhil.quizapp.controller;
+
+public class QuizController {
+
+}

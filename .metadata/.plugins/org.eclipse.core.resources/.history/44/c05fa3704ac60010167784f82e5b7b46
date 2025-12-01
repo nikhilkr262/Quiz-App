@@ -1,0 +1,5 @@
+package com.nikhil.quizapp.model;
+
+public class QuestionWrapper {
+
+}

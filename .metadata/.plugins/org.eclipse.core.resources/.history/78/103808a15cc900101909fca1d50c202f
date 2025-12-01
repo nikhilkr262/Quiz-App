@@ -1,0 +1,6 @@
+package com.nikhil.quizservice.feign;
+
+@FeignClient
+public interface QuizInterface {
+
+}

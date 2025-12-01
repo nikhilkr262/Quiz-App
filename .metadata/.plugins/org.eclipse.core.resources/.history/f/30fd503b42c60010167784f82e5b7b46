@@ -1,0 +1,5 @@
+package com.nikhil.quizapp.dao;
+
+public interface QuizDao {
+
+}
